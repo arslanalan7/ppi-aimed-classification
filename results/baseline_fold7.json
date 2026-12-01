@@ -1,0 +1,57 @@
+{
+  "dataset": "AIMed unified benchmark",
+  "fold": 7,
+  "train_size": 5118,
+  "test_size": 716,
+  "train_label_counts": {
+    "negative": 4220,
+    "positive": 898
+  },
+  "test_label_counts": {
+    "negative": 614,
+    "positive": 102
+  },
+  "accuracy": 0.7583798882681564,
+  "macro_f1": 0.6511222457871775,
+  "confusion_matrix_labels_negative_positive": [
+    [
+      470,
+      144
+    ],
+    [
+      29,
+      73
+    ]
+  ],
+  "classification_report": {
+    "negative": {
+      "precision": 0.9418837675350702,
+      "recall": 0.7654723127035831,
+      "f1-score": 0.8445642407906558,
+      "support": 614.0
+    },
+    "positive": {
+      "precision": 0.33640552995391704,
+      "recall": 0.7156862745098039,
+      "f1-score": 0.45768025078369906,
+      "support": 102.0
+    },
+    "accuracy": 0.7583798882681564,
+    "macro avg": {
+      "precision": 0.6391446487444936,
+      "recall": 0.7405792936066935,
+      "f1-score": 0.6511222457871775,
+      "support": 716.0
+    },
+    "weighted avg": {
+      "precision": 0.8556284878796545,
+      "recall": 0.7583798882681564,
+      "f1-score": 0.7894494824377094,
+      "support": 716.0
+    }
+  },
+  "model": {
+    "features": "TF-IDF word n-grams (1, 2), min_df=2, sublinear_tf=True",
+    "classifier": "LogisticRegression(class_weight='balanced', max_iter=2000, random_state=42)"
+  }
+}

@@ -22,6 +22,13 @@ pip install -r requirements.txt
 python src/train_baseline.py --fold 0
 ```
 
+## Run baseline
+```bash
+for fold in {0..9}; do
+  python src/train_baseline.py --fold "$fold"
+done
+```
+
 Open `notebooks/01_aimed_exploration_baseline.ipynb` to inspect the corpus and reproduce the baseline interactively. The script/notebook download the fold files into `data/raw/aimed/` when missing.
 
 Each example is one sentence and target protein pair. The corpus-provided `[E1]` and `[E2]` markers identify the pair; the output is its AIMed positive/negative annotation. This is classification of corpus annotations, not experimental verification of an interaction.
