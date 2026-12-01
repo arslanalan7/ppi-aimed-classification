@@ -1,0 +1,1 @@
+`baseline_fold0.json` contains the output of `python src/train_baseline.py --fold 0`. It is a preliminary single-fold result; final reporting should include results aggregated over all ten official folds.

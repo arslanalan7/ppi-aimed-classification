@@ -1,0 +1,24 @@
+# Gizli ayarlar ve anahtarlar
+.env
+.env.*
+!.env.example
+
+# Python ortamı ve önbellekler
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# İndirilen veri ve eğitilmiş model dosyaları
+data/raw/
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Günlükler ve işletim sistemi dosyaları
+*.log
+.DS_Store
